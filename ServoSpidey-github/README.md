@@ -17,7 +17,7 @@ Built for **Hack Club Fallen** (Maker Faire Shenzhen 2026).
 
 ## What it can do
 
-- **Walk**: forward, back, turn on the spot, strafe sideways, diagonals. Two gaits: *ripple* (default, easy on the servos) and *tripod* (faster).
+- **Walk**: forward, back, turn on the spot, strafe sideways, diagonals.2 walking modes *ripple* (default, easy on the servos) and *tripod* (faster).
 - **Phone control**: it makes its own Wi-Fi network. No app needed, just a web page.
 - **Eyes**: two glowing light-blue robot eyes on a 1.28" round screen, with 20 moods (happy, angry, scared, love, sleepy, dizzy, surprised, suspicious, confused, star eyes, cry, KO, shy, thinking, wink…). They blink, look around, and a little mouth moves when it talks.
 - **Sonar reactions**:
