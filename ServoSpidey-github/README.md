@@ -132,7 +132,7 @@ In the code the second board's pins are numbered 16–31, so back-left is 16/17/
 
 ## 3. Software setup (Arduino IDE)
 
-1. Install **Arduino IDE 2** and the **esp32** boards package by Espressif (version **3.x**).
+1. Install **Arduino IDE 2** and the **esp32** boards package by Espressif (version **3.3.12**).
 2. Install these libraries (Library Manager):
    - Adafruit PWM Servo Driver Library
    - Adafruit GFX Library
