@@ -61,7 +61,7 @@ The full list with quantities, approximate prices and where to buy is in **[BOM.
 
 ## 1. Print the parts
 
-Everything was printed on a Bambu Lab X2D with a 0.4 mm nozzle, **0.20 mm layers, 2 walls, PLA**.
+Everything was printed on a Bambu Lab X2D with a 0.4 mm nozzle, **0.20 mm layers, 2 walls, PLA and PETG for support interface**.
 There are three ways to get the files:
 
 | Folder | What's in it | When to use it |
