@@ -1,34 +1,34 @@
 # ServoSpidey – Bill of Materials
 
-Approximate AliExpress prices (Nov 2026). Spreadsheet version: [BOM.csv](BOM.csv).
+**These are the prices I paid when I placed my order on AliExpress (November 2026).** Prices change often, and AliExpress sometimes has deals for new shoppers, so yours may be different.
+USD prices are converted at about 1 GBP = 1.33 USD. Spreadsheet version: [BOM.csv](BOM.csv).
 
-| Category | Item | Qty | Used for | Approx. price each | Approx. total | Buy |
-|---|---|---|---|---|---|---|
-| Electronics | ESP32-S3 DevKitC-1 N16R8 (16 MB flash / 8 MB PSRAM) | 1 | Main controller - walking maths + eye animation + Wi-Fi | $8.00 | $8.00 | [AliExpress](https://www.aliexpress.com/w/wholesale-esp32-s3-n16r8.html) |
-| Electronics | PCA9685 16-channel PWM servo driver | 2 | Drives the 18 servos (0x40 right legs / 0x41 left legs) | $3.00 | $6.00 | [AliExpress](https://www.aliexpress.com/w/wholesale-pca9685.html) |
-| Electronics | MG90S metal-gear micro servo (180 degree) | 20 | 18 for the legs + 2 spares | $2.00 | $40.00 | [AliExpress](https://www.aliexpress.com/w/wholesale-mg90s-servo.html) |
-| Electronics | GC9A01 1.28in round TFT 240x240 (SPI) | 1 | The eyes | $4.00 | $4.00 | [AliExpress](https://www.aliexpress.com/w/wholesale-gc9a01.html) |
-| Electronics | RCWL-1601 ultrasonic sensor (3.3 V HC-SR04) | 1 | Sonar - scared / follow / wave detection | $1.50 | $1.50 | [AliExpress](https://www.aliexpress.com/w/wholesale-rcwl-1601.html) |
-| Electronics | MAX98357A I2S amplifier | 1 | Speaker amp for voice and sounds | $2.00 | $2.00 | [AliExpress](https://www.aliexpress.com/w/wholesale-max98357a.html) |
-| Electronics | Small speaker 4-8 ohm 2-3 W | 1 | Voice and sounds | $1.50 | $1.50 | [AliExpress](https://www.aliexpress.com/w/wholesale-small-speaker-4ohm-3w.html) |
-| Power | Buck converter 20 A / 300 W (set to 5.0-5.5 V) | 1 | Servo power (PCA9685 V+) | $8.00 | $8.00 | [AliExpress](https://www.aliexpress.com/w/wholesale-20a-buck-converter.html) |
-| Power | XL4015 5 A buck converter (set to 5.0 V) | 1 | Logic power - ESP32 + amp | $2.50 | $2.50 | [AliExpress](https://www.aliexpress.com/w/wholesale-xl4015.html) |
-| Power | 2S 7.4 V Li-ion / LiPo battery | 1 | Main battery | $15.00 | $15.00 | [AliExpress](https://www.aliexpress.com/w/wholesale-2s-7.4v-battery.html) |
-| Power | Mini 3-digit voltmeter (0.28in) | 1 | Battery voltage display on the lid | $1.00 | $1.00 | [AliExpress](https://www.aliexpress.com/w/wholesale-mini-voltmeter-0.28.html) |
-| Power | Power switch (10 A+) | 1 | Main on/off | $1.00 | $1.00 | [AliExpress](https://www.aliexpress.com/w/wholesale-rocker-switch-10a.html) |
-| Power | Battery connector pair (T-plug / XT60) | 1 | Battery to robot | $1.00 | $1.00 | [AliExpress](https://www.aliexpress.com/w/wholesale-xt60-connector.html) |
-| Power | 1000 uF 10 V electrolytic capacitor | 2 | One across each PCA9685 V+ terminal | $0.20 | $0.40 | [AliExpress](https://www.aliexpress.com/w/wholesale-1000uf-10v-capacitor.html) |
-| Wiring | 7x9 cm double-sided protoboard | 1 | Carrier board for the ESP32 and connectors | $1.00 | $1.00 | [AliExpress](https://www.aliexpress.com/w/wholesale-7x9-pcb-prototype.html) |
-| Wiring | Servo extension cables | 12 | Reaching the servos from the boards | $0.30 | $3.60 | [AliExpress](https://www.aliexpress.com/w/wholesale-servo-extension-cable.html) |
-| Wiring | Dupont / ribbon jumper wires (set) | 1 | Signal wiring | $3.00 | $3.00 | [AliExpress](https://www.aliexpress.com/w/wholesale-dupont-wire.html) |
-| Wiring | Silicone wire 18 AWG red + black (1 m each) | 1 | Battery and servo power | $2.00 | $2.00 | [AliExpress](https://www.aliexpress.com/w/wholesale-18awg-silicone-wire.html) |
-| Wiring | 2-pin screw terminals | 4 | Power connections on the protoboard | $0.10 | $0.40 | [AliExpress](https://www.aliexpress.com/w/wholesale-screw-terminal-2-pin.html) |
-| Mechanical | Neodymium disc magnets 6 x 2 mm | 18 | Lid (8 + 8) and sonar pod (1 + 1) - embedded during printing | $0.06 | $1.08 | [AliExpress](https://www.aliexpress.com/w/wholesale-6x2mm-magnet.html) |
-| Mechanical | M2 screw assortment | 1 | Screen and board mounting | $4.00 | $4.00 | [AliExpress](https://www.aliexpress.com/w/wholesale-m2-screw-set.html) |
-| Mechanical | Velcro cable ties | 1 | Cable management | $2.00 | $2.00 | [AliExpress](https://www.aliexpress.com/w/wholesale-velcro-cable-tie.html) |
-| Filament | PLA (grey + black + red + blue) | 1 | All printed parts (~1 kg total) | $15.00 | $15.00 | [AliExpress](https://www.aliexpress.com/w/wholesale-pla-filament.html) |
-| Filament | PETG (optional) | 1 | Only used as support interface (it peels cleanly off PLA) | — | — | — |
+| Category | Item | Option | Qty | Used for | Paid (GBP) | Paid (USD) | Link |
+|---|---|---|---|---|---|---|---|
+| Electronics | ESP32-S3 DevKitC-1 | N16R8, headers soldered | 1 | Main controller - walking maths, eye animation, Wi-Fi | £4.90 | $6.52 | [AliExpress](https://www.aliexpress.com/item/1005012092039320.html) |
+| Electronics | PCA9685 16-channel servo driver | 2pcs pack | 1 | Drives the 18 servos (0x40 right legs / 0x41 left legs) | £5.80 | $7.71 | [AliExpress](https://www.aliexpress.com/item/1005008070158266.html) |
+| Electronics | MG90S metal-gear servo | 5pcs, 180 degree | 4 | 18 for the legs + 2 spares | £25.87 | $34.41 | [AliExpress](https://www.aliexpress.com/item/1005008626768357.html) |
+| Electronics | GC9A01 1.28in round screen (240x240) | 1pc | 1 | The eyes | £3.05 | $4.06 | [AliExpress](https://www.aliexpress.com/item/1005009766462228.html) |
+| Electronics | RCWL-1601 ultrasonic sensor | 1pc | 1 | Sonar - scared / follow / wave detection | £2.60 | $3.46 | [AliExpress](https://www.aliexpress.com/item/1005011809957655.html) |
+| Electronics | MAX98357A I2S amplifier | 1pc | 1 | Speaker amp | £1.22 | $1.62 | [AliExpress](https://www.aliexpress.com/item/1005007629020891.html) |
+| Electronics | Speaker | 4 ohm 3 W | 1 | Voice and sounds | £1.07 | $1.42 | [AliExpress](https://www.aliexpress.com/item/1005008626624201.html) |
+| Power | Buck converter (servo power) | 20 A | 1 | PCA9685 V+, set to 5.0-5.5 V | £5.89 | $7.83 | [AliExpress](https://www.aliexpress.com/item/1005001711248152.html) |
+| Power | XL4015 buck converter (logic power) | 5 A step-down | 1 | ESP32 + amp, set to 5.0 V | £0.83 | $1.10 | [AliExpress](https://www.aliexpress.com/item/1005012741976007.html) |
+| Power | Mini voltmeter | 0.28in | 1 | Battery voltage on the lid | £1.03 | $1.37 | [AliExpress](https://www.aliexpress.com/item/1005006761200734.html) |
+| Power | Rocker switch | 15 A | 1 | Main on/off | £0.89 | $1.18 | [AliExpress](https://www.aliexpress.com/item/4000851590788.html) |
+| Power | Electrolytic capacitors | 1000 uF 10 V, 40pcs | 1 | One across each PCA9685 V+ | £2.93 | $3.90 | [AliExpress](https://www.aliexpress.com/item/1005011811368397.html) |
+| Wiring | Protoboard | 7x9 cm, 5pcs | 1 | Carrier board for the ESP32 and connectors | £3.53 | $4.69 | [AliExpress](https://www.aliexpress.com/item/1005007977006793.html) |
+| Wiring | Screw terminals | 2-pin, 10pcs | 1 | Power connections | £1.01 | $1.34 | [AliExpress](https://www.aliexpress.com/item/1005008981702999.html) |
+| Wiring | Pin headers | male + female set | 1 | Connectors on the protoboard | £2.37 | $3.15 | [AliExpress](https://www.aliexpress.com/item/1005010347602299.html) |
+| Wiring | Dupont jumper wires | 3 kinds, 120 wires | 1 | Signal wiring | £2.27 | $3.02 | [AliExpress](https://www.aliexpress.com/item/4000204858217.html) |
+| Wiring | Silicone wire | 18 AWG, 5 m | 1 | Battery and servo power | £3.01 | $4.00 | [AliExpress](https://www.aliexpress.com/item/1005006250522147.html) |
+| Mechanical | Neodymium magnets | 6x2 mm, 50pcs | 1 | Lid (8+8) and sonar pod (1+1), embedded while printing | £2.80 | $3.72 | [AliExpress](https://www.aliexpress.com/item/1005011993096142.html) |
+| Power | 2S 7.4 V Li-ion / LiPo battery | — | 1 | Main battery | — | — | — |
+| Mechanical | M2 screws | — | 1 | Screen and board mounting | — | — | — |
+| Mechanical | Velcro cable ties | — | 1 | Cable management | — | — | — |
+| Filament | PLA | about 440 g for all printed parts | 1 | All printed parts | — | — | — |
+| Filament | PETG (optional) | — | 1 | Only used as support interface | — | — | — |
 
-**Total: about $128**
+**Total paid: £71.07 (about $94.52)**, not including the battery, screws, cable ties and filament.
 
-Links go to AliExpress search results. Pick a seller with good reviews, and for the servos make sure they are **180°** MG90S, not 360° "continuous rotation".
+Tips: make sure the servos are **180°** MG90S (not 360° "continuous rotation"), and the ESP32-S3 is the **N16R8** version (it needs the PSRAM for the eyes).
