@@ -17,14 +17,14 @@ Built for **Hack Club Fallen** (Maker Faire Shenzhen 2026).
 
 ## What it can do
 
-- **Walk**: forward, back, turn on the spot, strafe sideways, diagonals.2 walking modes *ripple* (default, easy on the servos) and *tripod* (faster).
+- **Walk**: forward, back, turn on the spot, strafe sideways, diagonals.2 walking modes RIPPLE and TRIPOD which is faster.
 - **Phone control**: it makes its own Wi-Fi network. No app needed, just a web page.
-- **Eyes**: two glowing light-blue robot eyes on a 1.28" round screen, with 20 moods (happy, angry, scared, love, sleepy, dizzy, surprised, suspicious, confused, star eyes, cry, KO, shy, thinking, wink…). They blink, look around, and a little mouth moves when it talks.
+- **Eyes**: two glowing light-blue robot eyes on a 1.28" round screen, with 20 different facesa and animations (happy, angry, scared, love, sleepy, dizzy, surprised, suspicious, confused, star eyes, cry, KO, shy, thinking, wink and more). They can blink, look around, and a little mouth moves when it talks.
 - **Sonar reactions**:
   - gets scared and backs away if you get closer than 15 cm
   - follows your hand (`follow`)
-  - waves back if you wave at it twice
-  - shows a distance ring on the screen
+  - waves back if you wave at it twice(your hand has to be quite close to it tho)
+  - shows a distance ring on the screen(if youre too close it will get scared and back away)
 - **Voice and sounds**: 20 recorded voice clips, a robot speech synthesiser (`speak hello human`), and lots of beeps and tunes.
 - **Tricks**: wave, dance, push-ups, twist, look around, stretch, hop, lie down, lie flat with legs stretched out, and a `demo` mode that shows everything.
 
