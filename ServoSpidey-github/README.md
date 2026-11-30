@@ -138,7 +138,7 @@ In the code the second board's pins are numbered 16–31, so back-left is 16/17/
    - Adafruit GFX Library
    - Adafruit GC9A01A
    - ESP8266SAM *and* ESP8266Audio (both by Earle Philhower). These are for the speech.
-3. **Fix for ESP8266SAM on new compilers:** open `Documents/Arduino/libraries/ESP8266SAM/src/sam.c`, find line 67 (`int SAMMain();`) and put `//` in front of it. Without this you get "conflicting types for SAMMain".
+3. **Fix for ESP8266SAM on new compilers:** open `Documents/Arduino/libraries/ESP8266SAM/src/sam.c`, find line 67 (`int SAMMain();`) and put `//` in front of it. Without this you get "conflicting types for SAMMain" but you might not need to do this tho.
 4. Tools menu:
    - Board: **ESP32S3 Dev Module**
    - USB CDC On Boot: **Disabled**
