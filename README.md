@@ -58,7 +58,7 @@ Built for **Hack Club Fallen** (Maker Faire Shenzhen 2026).
 
 ## Parts list
 
-The full list with quantities, approximate prices and where to buy is in **[BOM.md](BOM.md)** (or [BOM.csv](BOM.csv) as a spreadsheet) (about **$130** in total from AliExpress).
+The full list with quantities, approximate prices and where to buy is in **[BOM.md](BOM.md)** (or [BOM.csv](BOM.csv) as a spreadsheet) (about **$95** in total from AliExpress).
 
 | Qty | Part | Notes |
 |---|---|---|
