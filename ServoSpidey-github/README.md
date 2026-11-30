@@ -25,8 +25,8 @@ Built for **Hack Club Fallen** (Maker Faire Shenzhen 2026).
   - follows your hand 
   - waves back if you wave at it twice(your hand has to be quite close to it tho)
   - shows a distance ring on the screen(if youre too close it will get scared and back away)
-- **Voice and sounds**: 20 recorded voice clips, a robot speech synthesiser (`speak hello human`), and lots of beeps and tunes.
-- **Tricks**: wave, dance, push-ups, twist, look around, stretch, hop, lie down, lie flat with legs stretched out, and a `demo` mode that shows everything.
+- **Voice and sounds**: 20 recorded voice clips, a robot speech synthesiser and lots of beeps and tunes.
+- **Tricks**: wave, dance, push-ups, twist, look around, stretch, hop, lie down, lie flat with legs stretched out, and a demo mode that shows everything.
 
 
 <p>
