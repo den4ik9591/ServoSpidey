@@ -44,7 +44,7 @@ The full list with quantities, approximate prices and where to buy is in **[BOM.
 |---|---|---|
 | 1 | ESP32-S3 DevKitC-1 **N16R8** | needs the 8 MB PSRAM for the eye animation |
 | 2 | PCA9685 16-channel servo driver | bridge **A0** on the second one so it becomes address 0x41 |
-| 18 (+spares) | MG90S servo, **180°, metal gear** | ⚠️ some sellers ship 360° "continuous" ones that can't be used |
+| 18 (+spares) | MG90S servo, **180°, metal gear** |  some sellers ship 360° "continuous" ones that can't be used |
 | 1 | GC9A01 1.28" round TFT (240×240, SPI) | the eyes. The glass is fragile, see [Assembly tips](#assembly-tips) |
 | 1 | RCWL-1601 ultrasonic sensor | the 3.3 V version of the HC-SR04 |
 | 1 | MAX98357A I2S amplifier + small 4–8 Ω speaker | |
@@ -109,7 +109,7 @@ All grounds connected together.
 | Sonar RCWL-1601 | TRIG / ECHO | **4 / 5** (VCC → 3.3 V) |
 | Amp MAX98357A | BCLK / LRC / DIN | **15 / 16 / 17** (VIN → 5 V) |
 
-⚠️ Don't use GPIO **0, 3, 45, 46**. They're boot strapping pins, and a short on them makes the board boot-loop.
+ Don't use GPIO **0, 3, 45, 46**. They're boot strapping pins, and a short on them makes the board boot-loop.
 GPIO **35, 36, 37** are taken by the PSRAM.
 
 ### Servo channels
