@@ -10,6 +10,10 @@ Built for **Hack Club Fallen** (Maker Faire Shenzhen 2026).
 <img src="Images/photo_2026-11-30_16-39-15.jpg" width="49%">
 </p>
 
+**▶ Demo video:**
+
+[![Watch the ServoSpidey demo](https://img.youtube.com/vi/f7F3Sm_8B0g/hqdefault.jpg)](https://youtube.com/shorts/f7F3Sm_8B0g)
+
 **What I did myself**
 - SpiderServo was fully my idea which i wanted to do for a long time but didnt really haave an opportunity before this
 - All the features for the ServoSpidey are also my idea
@@ -54,7 +58,7 @@ Built for **Hack Club Fallen** (Maker Faire Shenzhen 2026).
 
 ## Parts list
 
-The full list with quantities, approximate prices and where to buy is in **[BOM.csv](BOM.csv)** (about **$130** in total from AliExpress).
+The full list with quantities, approximate prices and where to buy is in **[BOM.md](BOM.md)** (or [BOM.csv](BOM.csv) as a spreadsheet) (about **$130** in total from AliExpress).
 
 | Qty | Part | Notes |
 |---|---|---|
@@ -254,17 +258,17 @@ The full list is at the top of `servospidey.ino`.
 ```
 firmware/servospidey/   main firmware (servospidey.ino + voice clips)
 firmware/tools/         test sketches used while building
-hardware/pcb-v2/        custom main board (KiCad + JLCPCB files) - designed, NOT built/tested yet
+pcb-v2/                 custom main board (KiCad + JLCPCB files) - designed, NOT built/tested yet
 3mf/                    ready-to-print Bambu Studio projects (plates, settings, magnet pauses)
 cad/stl/                STL files for any slicer
-BOM.csv                 full parts list with prices and links
+BOM.md / BOM.csv        full parts list with prices and links
 Images/                 photos of the build
 docs/images/            wiring diagram and eye mock-ups
 ```
 
 ## Custom PCB (optional, untested)
 
-[`hardware/pcb-v2/`](hardware/pcb-v2/) has a KiCad board that puts the ESP32-S3, both PCA9685s, 18 servo headers and all the connectors on one 90×70 mm PCB.
+[`pcb-v2/`](pcb-v2/) has a KiCad board that puts the ESP32-S3, both PCA9685s, 18 servo headers and all the connectors on one 90×70 mm PCB.
 **It hasn't been ordered or tested yet.** The robot in the photos is wired with modules on a protoboard.
 
 ## Credits
