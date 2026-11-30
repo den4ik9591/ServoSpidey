@@ -1,0 +1,28 @@
+Part,Refs,Footprint,Qty
+1000uF 10V,C20 C21,CP_Radial_D8.0mm_P3.50mm,2
+Expansion: 3V3 GND IO41 IO42 TX0 RX0,J30,PinHeader_1x06_P2.54mm_Vertical,1
+FL coxa (ch 16),J20,PinHeader_1x03_P2.54mm_Vertical,1
+FL femur (ch 17),J21,PinHeader_1x03_P2.54mm_Vertical,1
+FL tibia (ch 18),J22,PinHeader_1x03_P2.54mm_Vertical,1
+FR coxa (ch 0),J10,PinHeader_1x03_P2.54mm_Vertical,1
+FR femur (ch 1),J11,PinHeader_1x03_P2.54mm_Vertical,1
+FR tibia (ch 2),J12,PinHeader_1x03_P2.54mm_Vertical,1
+ML coxa (ch 20),J23,PinHeader_1x03_P2.54mm_Vertical,1
+ML femur (ch 21),J24,PinHeader_1x03_P2.54mm_Vertical,1
+ML tibia (ch 22),J25,PinHeader_1x03_P2.54mm_Vertical,1
+MPU6050: VCC GND SCL SDA INT,J7,PinHeader_1x05_P2.54mm_Vertical,1
+MR coxa (ch 4),J13,PinHeader_1x03_P2.54mm_Vertical,1
+MR femur (ch 5),J14,PinHeader_1x03_P2.54mm_Vertical,1
+MR tibia (ch 6),J15,PinHeader_1x03_P2.54mm_Vertical,1
+Mic INMP441: VDD GND SD WS SCK L/R,J9,PinHeader_1x06_P2.54mm_Vertical,1
+RL coxa (ch 24),J26,PinHeader_1x03_P2.54mm_Vertical,1
+RL femur (ch 25),J27,PinHeader_1x03_P2.54mm_Vertical,1
+RL tibia (ch 26),J28,PinHeader_1x03_P2.54mm_Vertical,1
+RR coxa (ch 8),J16,PinHeader_1x03_P2.54mm_Vertical,1
+RR femur (ch 9),J17,PinHeader_1x03_P2.54mm_Vertical,1
+RR tibia (ch 10),J18,PinHeader_1x03_P2.54mm_Vertical,1
+SPARE_A (ch 12),J19,PinHeader_1x03_P2.54mm_Vertical,1
+SPARE_B (ch 28),J29,PinHeader_1x03_P2.54mm_Vertical,1
+Screen GC9A01: VCC GND SCL SDA DC CS RST,J5,PinHeader_1x07_P2.54mm_Vertical,1
+Sonar RCWL-1601: VCC TRIG ECHO GND,J6,PinHeader_1x04_P2.54mm_Vertical,1
+Speaker amp MAX98357: LRC BCLK DIN GAIN SD GND VIN,J8,PinHeader_1x07_P2.54mm_Vertical,1
