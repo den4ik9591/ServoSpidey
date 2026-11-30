@@ -170,7 +170,7 @@ Upload these one at a time while you build, before the main firmware:
    - **femur** is level (horizontal)
    - **tibia** points 90 deg down from femur
 3. Upload the main firmware and type `p0`. All joints go to 90° again. If a joint is a few degrees off, change its **trim** in the `CAL` table at the top of the code (e.g. `+5` or `-5`).
-4. If a joint moves the **wrong way**, flip its **dir** (`+1` ↔ `-1`). The left side is already mirrored (`-1`).
+4. If a joint moves the **wrong way**, flip its **dir** (`+1` <-> `-1`). The left side is already mirrored (`-1`).
 5. Leg lengths are at the top of the code (`COXA_LEN`, `FEMUR_LEN`, `TIBIA_LEN`). If you change the leg design, measure yours from the joint centres. The tibia length is measured from the knee screw to the foot tip.
 
 Test new things with the robot **lifted off the table** first. A servo that's stalled against something gets hot fast.
@@ -192,10 +192,10 @@ Buttons for walking, tricks, moods and sounds.
 | `x` | stop |
 | `wave` `wave2` | wave one leg / both front legs |
 | `dance` `pushup` `twist` `look` `stretch` `hop` | tricks |
-| `lay` / `flat` | lie down with legs folded / lie flat with legs stretched out |
+| `lay` / `flat` | lie down with legs folded / lies flat with legs stretched out |
 | `follow` | follows your hand with the sonar |
 | `auto` | walks around on its own and avoids obstacles |
-| `demo` | ~90 second show of everything |
+| `demo` | about 90 second show of everything |
 | `eye happy` | set a mood (`eye` + normal, happy, angry, scared, sad, love, sleepy, dizzy, surprised, suspicious, confused, stars, bored, cry, ko, shy, think, wink…) |
 | `say hello` / `clip hello` / `speak any text` | sounds, voice clips, speech |
 | `vol 0-10`, `mute`, `unmute` | volume |
@@ -211,7 +211,7 @@ The full list is at the top of `servospidey.ino`.
 - **Screen glass breaks easily.** I cracked two. Don't clamp the glass: put foam tape between the screen and the case and only tighten the screws until they're snug.
 - If the robot goes limp after a few steps, the servo power supply is dipping. Use a stronger buck and thicker wires, and check the capacitors.
 - If one side doesn't move, check that board's V+ power and that A0 is bridged on the second PCA9685.
-- The `ripple` gait keeps 4–5 feet on the ground, which is much easier on MG90S servos than `tripod`.
+- The ripple gait keeps 4–5 feet on the ground, which is much easier on MG90S servos than tripod.
 
 ---
 
