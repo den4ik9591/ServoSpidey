@@ -13,7 +13,7 @@ Built for **Hack Club Fallen** (Maker Faire Shenzhen 2026).
 ** Demo video:**
 New screen is coming very soon and ill refilm this video when it comes,sorry about this((
 
-[![Watch the ServoSpidey demo](https://img.youtube.com/vi/f7F3Sm_8B0g/hqdefault.jpg)](https://youtube.com/shorts/f7F3Sm_8B0g)
+[![Watch the ServoSpidey demo](https://img.youtube.com/vi/49xZVoX8b28/hqdefault.jpg)](https://youtube.com/shorts/49xZVoX8b28)
 
 **What I did myself**
 - SpiderServo was fully my idea which i wanted to do for a long time but didnt really haave an opportunity before this
