@@ -11,7 +11,6 @@ Built for **Hack Club Fallen** (Maker Faire Shenzhen 2026).
 </p>
 
 ** Demo video:**
-New screen is coming very soon and ill refilm this video when it comes,sorry about this((
 
 [![Watch the ServoSpidey demo](https://img.youtube.com/vi/49xZVoX8b28/hqdefault.jpg)](https://youtube.com/shorts/49xZVoX8b28)
 
