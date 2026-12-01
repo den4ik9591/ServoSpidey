@@ -91,6 +91,7 @@ There are three ways to get the files:
 |---|---|---|
 | [`3mf/`](3mf/) | **Ready-to-print Bambu Studio projects** with all plates, settings, supports and magnet pauses already set up | you have a Bambu printer: open and print |
 | [`cad/stl/`](cad/stl/) | STL files | any other slicer |
+| [`STEP/`](STEP/) | STEP files of every part + the whole robot (`Full spider no parts.step`) | opening or editing the design in any CAD program |
 | [Fusion 360 design (online)](https://a360.co/4kEdamm) | the full Fusion 360 design: view it in your browser or download it | you want to change the design |
 
 ### What to print
@@ -264,6 +265,7 @@ firmware/tools/         test sketches used while building
 pcb-v2/                 custom main board (KiCad + JLCPCB files) - designed, NOT built/tested yet
 3mf/                    ready-to-print Bambu Studio projects (plates, settings, magnet pauses)
 cad/stl/                STL files for any slicer
+STEP/                   STEP files (each part + full assembly)
 BOM.md / BOM.csv        full parts list with prices and links
 Images/                 photos of the build
 docs/images/            wiring diagram and eye mock-ups
