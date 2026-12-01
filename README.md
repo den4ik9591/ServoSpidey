@@ -6,6 +6,7 @@ a sonar "nose", a speaker with a voice, and control from your phone over Wi-Fi.
 Built for **Hack Club Fallen** (Maker Faire Shenzhen 2026).
 
 <p>
+<img width="960" height="1280" alt="photo_2026-12-01_21-38-39" src="https://github.com/user-attachments/assets/42a4e81c-d207-44d1-a385-8fb3e39d2d62" />
 <img src="Images/photo_2026-11-30_16-38-37.jpg" width="49%">
 <img src="Images/photo_2026-11-30_16-39-15.jpg" width="49%">
 </p>
