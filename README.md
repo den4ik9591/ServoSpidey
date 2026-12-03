@@ -1,4 +1,7 @@
 # ServoSpidey
+<img width="1189" height="1280" alt="photo_2026-11-30_20-25-29" src="https://github.com/user-attachments/assets/1fe1e17a-4884-4440-8016-726e7d454336" />
+<img width="960" height="1280" alt="photo_2026-12-01_21-38-39" src="https://github.com/user-attachments/assets/db126c2d-9cee-4823-83c9-be8fde2da529" />
+
 
 Ive made the ServoSpidey because i wanted to make my own spider that could walk and speak for ages and now thanks to fallen ive got an opportunity to do so.
  
@@ -39,6 +42,9 @@ Ive made the ServoSpidey because i wanted to make my own spider that could walk 
   - shows a distance ring on the screen(if youre too close it will get scared and back away)
 - **Voice and sounds**: 20 recorded voice clips a robot speech synthesiser and lots of beeps and tunes and it knows how and when to use it
 - **Tricks**: wave, dance, push-ups, twist, look around, stretch, hop, lie down, lie flat with legs stretched out, and a demo mode that shows everything.
+
+<img width="760" height="850" alt="eyes_moods_2" src="https://github.com/user-attachments/assets/45fedeb4-c1ea-4c88-af14-48b5fd7867a3" />
+<img width="780" height="840" alt="eyes_moods_1" src="https://github.com/user-attachments/assets/0066528a-35f0-4cf0-b834-edec565e01dd" />
 
 
 
@@ -94,6 +100,7 @@ battery -> switch -> 20A Buck set to 5.0-6.0v -> PCA V+ and GND
                   | 5A Buck set to 5v -> ESP32 5Vin and GND
 ```
 - *Dont forget to put 16v 1000uf capacitor into PCA board power in and dont mess up +ve and -ve*
+![wiring](docs/images/wiring.svg)
 
 
 ## Setting up Arduino IDE
@@ -217,6 +224,19 @@ docs/images/            wiring diagram and eye mock-ups
 
 [`pcb-v2/`](pcb-v2/) has a KiCad board that puts the ESP32-S3, both PCA9685s, 18 servo headers and all the connectors on one 90×70 mm PCB 
 **It hasn't been ordered or tested yet.** ServoSpidey on the photos used basic protoboard
+
+## Build photos
+
+<p>
+<img src="Images/photo_2026-11-30_16-38-34.jpg" width="32%">
+<img src="Images/photo_2026-11-30_16-36-14.jpg" width="32%">
+<img src="Images/photo_2026-11-30_16-38-36.jpg" width="32%">
+</p>
+<p>
+<img src="Images/photo_2026-11-30_16-38-33.jpg" width="32%">
+<img src="Images/photo_2026-11-30_16-39-01.jpg" width="32%">
+<img src="Images/photo_2026-11-30_16-35-53.jpg" width="32%">
+</p>
 
 ## Credits
 
