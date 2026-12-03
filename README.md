@@ -31,7 +31,7 @@ Ive made the ServoSpidey because i wanted to make my own spider that could walk 
 - Ive had and idea and shared it with CLaude and then tested it on the robot and improved it by finding errors and bugs
 - Ive also learned a lot of usefull stuff about electronics which matters for this project and my future ones aswell
 
-# What it can do
+## What it can do
 
 - **Walk**: forward, back, turn on the spot, walk sideways like a crab, diagonals it has 2 walking modes RIPPLE and TRIPOD which is faster but more effort for servos
 - **Phone control**: it makes its own Wi-Fi network so no app needed just a web page and doesnt matter if its IOS or Android
