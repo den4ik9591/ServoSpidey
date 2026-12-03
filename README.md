@@ -163,9 +163,8 @@ After you done that follow this:
  If you have any issues with something not working you need to find the problem using this table 
 
  ### Test tools (`firmware/tools/`)
-Upload these one at a time while you build, before the main firmware:
-
-| Sketch | What it's for |
+ 
+| Tool file | What its for |
 |---|---|
 | `i2c_scanner` | check both servo boards are found: you should see **0x40, 0x41** (and 0x70, which is normal) |
 | `leg_builder` | puts servos at exact angles while you screw the legs together. Type `build` for the build pose, `find 9` to wiggle one channel |
