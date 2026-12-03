@@ -1,6 +1,7 @@
 # ServoSpidey
-<img width="1189" height="1280" alt="photo_2026-11-30_20-25-29" src="https://github.com/user-attachments/assets/1fe1e17a-4884-4440-8016-726e7d454336" />
 <img width="960" height="1280" alt="photo_2026-12-01_21-38-39" src="https://github.com/user-attachments/assets/db126c2d-9cee-4823-83c9-be8fde2da529" />
+<img width="1189" height="1280" alt="photo_2026-11-30_20-25-29" src="https://github.com/user-attachments/assets/1fe1e17a-4884-4440-8016-726e7d454336" />
+
 
 
 Ive made the ServoSpidey because i wanted to make my own spider that could walk and speak for ages and now thanks to fallen ive got an opportunity to do so.
