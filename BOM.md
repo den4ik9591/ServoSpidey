@@ -12,7 +12,7 @@ USD prices are converted at about 1 GBP = 1.33 USD. Spreadsheet version: [BOM.cs
 | Electronics | RCWL-1601 ultrasonic sensor | 1pc | 1 | Sonar - scared / follow / wave detection | £2.60 | $3.46 | [AliExpress](https://www.aliexpress.com/item/1005011809957655.html) |
 | Electronics | MAX98357A I2S amplifier | 1pc | 1 | Speaker amp | £1.22 | $1.62 | [AliExpress](https://www.aliexpress.com/item/1005007629020891.html) |
 | Electronics | Speaker | 4 ohm 3 W | 1 | Voice and sounds | £1.07 | $1.42 | [AliExpress](https://www.aliexpress.com/item/1005008626624201.html) |
-| Power | Buck converter (servo power) | 20 A | 1 | PCA9685 V+, set to 5.0-5.5 V | £5.89 | $7.83 | [AliExpress](https://www.aliexpress.com/item/1005001711248152.html) |
+| Power | Buck converter (servo power) | 20 A | 1 | PCA9685 V+, set to 5.0-6.0 V | £5.89 | $7.83 | [AliExpress](https://www.aliexpress.com/item/1005001711248152.html) |
 | Power | XL4015 buck converter (logic power) | 5 A step-down | 1 | ESP32 + amp, set to 5.0 V | £0.83 | $1.10 | [AliExpress](https://www.aliexpress.com/item/1005012741976007.html) |
 | Power | Mini voltmeter | 0.28in | 1 | Battery voltage on the lid | £1.03 | $1.37 | [AliExpress](https://www.aliexpress.com/item/1005006761200734.html) |
 | Power | Rocker switch | 15 A | 1 | Main on/off | £0.89 | $1.18 | [AliExpress](https://www.aliexpress.com/item/4000851590788.html) |
@@ -24,7 +24,7 @@ USD prices are converted at about 1 GBP = 1.33 USD. Spreadsheet version: [BOM.cs
 | Wiring | Silicone wire | 18 AWG, 5 m | 1 | Battery and servo power | £3.01 | $4.00 | [AliExpress](https://www.aliexpress.com/item/1005006250522147.html) |
 | Mechanical | Neodymium magnets | 6x2 mm, 50pcs | 1 | Lid (8+8) and sonar pod (1+1), embedded while printing | £2.80 | $3.72 | [AliExpress](https://www.aliexpress.com/item/1005011993096142.html) |
 | Power | 2S 7.4 V Li-ion / LiPo battery | — | 1 | Main battery | — | — | — |
-| Mechanical | M2 screws | — | 1 | Screen and board mounting | — | — | — |
+| Mechanical | M2,M2.5 set screws and heat inserts | — | 1 | Screen and board mounting | — | — | — |
 | Mechanical | Velcro cable ties | — | 1 | Cable management | — | — | — |
 | Filament | PLA | about 440 g for all printed parts | 1 | All printed parts | — | — | — |
 | Filament | PETG (optional) | — | 1 | Only used as support interface | — | — | — |
