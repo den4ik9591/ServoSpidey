@@ -93,6 +93,7 @@ There are three ways to get the files:
 | [`cad/stl/`](cad/stl/) | STL files | any other slicer |
 | [`STEP/`](STEP/) | STEP files of every part + the whole robot (`Full spider no parts.step`) | opening or editing the design in any CAD program |
 | [Fusion 360 design (online)](https://a360.co/4kEdamm) | the full Fusion 360 design: view it in your browser or download it | you want to change the design |
+Fusion 360 file (https://github.com/den4ik9591/ServoSpidey/releases/download/V1-F3D-Files/ServoSpidey.f3d)
 
 ### What to print
 
