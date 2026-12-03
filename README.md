@@ -115,7 +115,7 @@ battery -> switch -> 20A Buck set to 5.0-6.0v -> PCA V+ and GND
 *To fix complile error do this*
 - open Documents/Arduino/libraries/ESP8266SAM/src/sam.c, find line 67 (int SAMMain();) and put // in front of it. Without this you get "conflicting types for SAMMain" but you might not need to do this tho
   
-# You also need to set up the board menu
+### You also need to set up the board menu
 - Board: ESP32S3 Dev Module
 - USB CDC On Boot: Disabled
 - PSRAM: OPI PSRAM
