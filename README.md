@@ -1,7 +1,7 @@
 # ServoSpidey 🕷️
 
 A 3D-printed hexapod (6 legs, 18 servos) with an ESP32-S3, animated robot eyes on a round screen,
-a sonar "nose", a speaker with a voice, and control from your phone over Wi-Fi.
+a sonar on top, a speaker with a voice, and control from your phone over Wi-Fi.
 
 Built for **Hack Club Fallen** (Maker Faire Shenzhen 2026).
 
@@ -14,6 +14,8 @@ Built for **Hack Club Fallen** (Maker Faire Shenzhen 2026).
 ** Demo video:**
 
 [![Watch the ServoSpidey demo](https://img.youtube.com/vi/49xZVoX8b28/hqdefault.jpg)](https://youtube.com/shorts/49xZVoX8b28)
+
+Ive made servospidey because i wanted to make a spider robot for a long time that would walk and even talk and i wanted to do it for a long time but finally i got an opportunity thanks to Fallen
 
 **What I did myself**
 - SpiderServo was fully my idea which i wanted to do for a long time but didnt really haave an opportunity before this
