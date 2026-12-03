@@ -18,7 +18,7 @@ Wiring,Dupont jumper wires,"3 kinds, 120 wires",1,Signal wiring,2.27,3.02,https:
 Wiring,Silicone wire,"18 AWG, 5 m",1,Battery and servo power,3.01,4.00,https://www.aliexpress.com/item/1005006250522147.html
 Mechanical,Neodymium magnets,"6x2 mm, 50pcs",1,"Lid (8+8) and sonar pod (1+1), embedded while printing",2.80,3.72,https://www.aliexpress.com/item/1005011993096142.html
 Power,2S 7.4 V Li-ion / LiPo battery,,1,Main battery,,,
-Mechanical,M2,M2.5 screws,,1,Screen and board mounting,,,
+Mechanical,"M2, M2.5 screws and heat inserts",,1,Screen and board mounting,,,
 Mechanical,Velcro cable ties,,1,Cable management,,,
 Filament,PLA,about 440 g for all printed parts,1,All printed parts,,,
 Filament,PETG (optional),,1,Only used as support interface,,,
