@@ -63,8 +63,8 @@ Ive made the ServoSpidey because i wanted to make my own spider that could walk 
 
 - Ready to print Bambu files: [3mf](3mf/)
 - STL files: [cad/stl](cad/stl/)
-- STEP files for every part: [STEP](STEP/)
-- Full Fusion 360 file: [ServoSpidey.f3d](cad/ServoSpidey.f3d)
+- STEP files for every part: [STEP](cad/STEP/)
+- Full Fusion 360 file: [ServoSpidey.f3d](cad/F3D/ServoSpidey.f3d)
 
 ## SOLDERING AND WIRING
 
@@ -215,7 +215,8 @@ firmware/tools/         test sketches used while building
 pcb-v2/                 custom main board (KiCad + JLCPCB files) - designed, NOT built/tested yet
 3mf/                    ready-to-print Bambu Studio projects (plates, settings, magnet pauses)
 cad/stl/                STL files for any slicer
-STEP/                   STEP files (each part + full assembly)
+cad/STEP/               STEP files (each part + full assembly)
+cad/F3D/                full Fusion 360 file
 BOM.md / BOM.csv        full parts list with prices and links
 Images/                 photos of the build
 docs/images/            wiring diagram and eye mock-ups
