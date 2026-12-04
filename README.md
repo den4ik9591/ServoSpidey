@@ -64,7 +64,7 @@ Ive made the ServoSpidey because i wanted to make my own spider that could walk 
 - Ready to print Bambu files: [3mf](3mf/)
 - STL files: [cad/stl](cad/stl/)
 - STEP files for every part: [STEP](STEP/)
-- Full Fusion 360 file: [ServoSpidey.f3d](https://github.com/den4ik9591/ServoSpidey/releases/download/V1-F3D-Files/ServoSpidey.f3d)
+- Full Fusion 360 file: [ServoSpidey.f3d](cad/ServoSpidey.f3d)
 
 ## SOLDERING AND WIRING
 
